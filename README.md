@@ -2,7 +2,7 @@
 
 Yeraltında geçen karınca kolonisi strateji oyunu. Deneme sürümü, Windows için.
 
-**[Oyunu indir](https://github.com/cihatmayus1-sketch/Usta-Koloni-Oyun/releases/latest/download/Usta-Koloni-Oyun.zip)** (457 MB)
+**[Oyunu indir](https://github.com/cihatmayus1-sketch/Usta-Koloni-Oyun/releases/latest/download/Usta-Koloni-Oyun.zip)** (533 MB)
 
 1. Zip'i bir klasöre çıkart.
 2. `UstaKoloni.exe` dosyasını aç.
