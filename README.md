@@ -1,6 +1,6 @@
 # Usta Koloni
 
-Yeraltında geçen karınca kolonisi strateji oyunu. Deneme sürümü 0.5, Windows için.
+Yeraltında geçen karınca kolonisi strateji oyunu. Deneme sürümü 0.5.1, Windows için.
 
 **[Oyunu indir](https://github.com/cihatmayus1-sketch/Usta-Koloni-Oyun/releases/latest/download/Usta-Koloni-Oyun.zip)** (801 MB)
 
